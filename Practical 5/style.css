@@ -1,0 +1,23 @@
+
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: green;
+}
+
+p, li {
+    font-size: 18px;
+}
+
+ul {
+    list-style-position: inside;
+}
